@@ -6,4 +6,4 @@ function autenticateUser(usuario, senha){
 }
 
 console.log(autenticateUser("admin", "admiradorsecreto123")); // Login realizado com sucesso!
-console.log(autenticateUser("user", "password")); // usuário ou senha incorretos!
+console.log(autenticateUser("user", "password")); // usuário ou senha incorretos!git
